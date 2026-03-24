@@ -7,13 +7,10 @@
 🧠 Sobre mim
 Sou estudante de Ciência da Computação, com grande interesse na área de tecnologia e desenvolvimento. Estou focado em construir uma base sólida em programação e aprimorar minhas habilidades para me tornar um profissional cada vez mais preparado para o mercado.
 
-🛠️ Tecnologias e ferramentas
-💡 Atualmente estudando:
-☕ Java
-🐍 Python
+🌐 HTML
+🎨 CSS
 🔧 Git e GitHub
 🤖 Inteligência Artificial
-🗂️ Modelagem de sistemas
 
 📈 Objetivos
 • Evoluir constantemente na programação
@@ -21,7 +18,7 @@ Sou estudante de Ciência da Computação, com grande interesse na área de tecn
 • Conquistar minha primeira oportunidade na área de tecnologia
 
 📫 Contato
-💼 LinkedIn: (coloque seu link aqui)
+💼 LinkedIn: https://www.linkedin.com/in/yan-luiz-09915b380/
 
 🚧 Em construção...
 Ainda estou desenvolvendo meus projetos, mas em breve você verá novidades por aqui! 👨‍💻
